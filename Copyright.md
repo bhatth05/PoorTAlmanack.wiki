@@ -1,0 +1,1 @@
+Copyright for Poor T's Almanack is owned by ejoy and all rights are reserved
